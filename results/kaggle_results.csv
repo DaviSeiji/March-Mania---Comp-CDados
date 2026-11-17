@@ -1,0 +1,64 @@
+Experimento,Modelo,RankingHistorico,Top,ScoreKaggle,Arquivo,DescricaoKaggle,StatusKaggle,Execucao
+1,Regressão Linear,,,0.05441,submission_baseline_linear_2026.csv,Baseline Linear Regression,Complete (after deadline),informada
+2,Random Forest,,,0.06246,submission_seed_winrate_optuna_random_forest_2026.csv,Exp 2 - Random Forest,Complete (after deadline),informada
+2,Regressão Linear,,,0.05765,submission_seed_winrate_optuna_linear_2026.csv,Exp 2 - Reg. Lin.,Complete (after deadline),informada
+2,XGBoost,,,0.06095,submission_seed_winrate_optuna_xgboost_2026.csv,Exp 2 - XGBoost,Complete (after deadline),informada
+3,Random Forest,,,0.05901,submission_exp3_winrate_15_random_forest_2026.csv,Exp 3 - RandomForest 15gWinRate,Complete (after deadline),informada
+3,Regressão Linear,,,0.05765,submission_exp3_winrate_todos_linear_2026.csv,Exp 3 - RegLin TodosWinRate,Complete (after deadline),informada
+3,XGBoost,,,0.06268,submission_exp3_winrate_10_xgboost_2026.csv,Exp 3 - XGBoost 10gWinRate,Complete (after deadline),informada
+4,Random Forest,,,0.05586,submission_exp4_features_random_forest_2026.csv,Exp 4 - Random Forest,Complete (after deadline),informada
+4,Regressão Linear,,,0.05010,submission_exp4_features_linear_2026.csv,exp4 - RegLin,Complete (after deadline),informada
+4,XGBoost,,,0.05681,submission_exp4_features_xgboost_2026.csv,Exp 4 - XGBoost,Complete (after deadline),informada
+5,Random Forest,,,0.05677,submission_exp5_elo_random_forest_2026.csv,Exp 5 - Random Forest,Complete (after deadline),informada
+5,Regressão Linear,,,0.05110,submission_exp5_elo_linear_2026.csv,Exp 5 - Reg. Linear,Complete (after deadline),informada
+5,XGBoost,,,0.05886,submission_exp5_elo_xgboost_2026.csv,Exp 5 - XGBoost,Complete (after deadline),informada
+6,Regressão Linear,,,0.05110,submission_exp6_limite_margem_linear_2026.csv,Exp 6 - Reg. Linear,Complete (after deadline),informada
+7,Random Forest,,,0.05731,submission_exp7_features_detalhadas_random_forest_2026.csv,Exp 7 - Random Forest,Complete (after deadline),informada
+7,Regressão Linear,,,0.04805,submission_exp7_features_detalhadas_linear_2026.csv,Exp 7 - Reg. Linear,Complete (after deadline),informada
+7,XGBoost,,,0.05746,submission_exp7_features_detalhadas_xgboost_2026.csv,Exp 7 - XGBoost,Complete (after deadline),informada
+8,H2O,,1,0.04816,submission_exp8_h2o_automl_top1_2026.csv,Exp 8 - Top1,Complete (after deadline),informada
+8,H2O,,2,0.04783,submission_exp8_h2o_automl_top2_2026.csv,Exp 8 - Top2,Complete (after deadline),informada
+8,H2O,,3,0.04874,submission_exp8_h2o_automl_top3_2026.csv,Exp 8 - Top3,Complete (after deadline),informada
+9,AutoGluon,,1,0.05189,submission_exp9_autogluon_top1_2026.csv,exp9 - autogluon - top1,Complete (after deadline),informada
+9,AutoGluon,,2,0.05094,submission_exp9_autogluon_top2_2026.csv,exp9 - autogluon - top2,Complete (after deadline),informada
+9,AutoGluon,,3,0.05211,submission_exp9_autogluon_top3_2026.csv,exp9 - autogluon - top3,Complete (after deadline),informada
+10,H2O,,1,0.05335,submission_exp10_h2o_similarity_top1_2026.csv,exp 10 - similarity top1,Complete (after deadline),informada
+10,H2O,,2,0.05038,submission_exp10_h2o_similarity_top2_2026.csv,exp 10 - similarity top 2,Complete (after deadline),informada
+10,H2O,,3,0.05479,submission_exp10_h2o_similarity_top3_2026.csv,exp 10 - similarity top 3,Complete (after deadline),informada
+11,H2O,Logistic Brier,1,0.04989,submission_exp11_h2o_lb_top1_2026.csv,exp 11 - h20 - lb - top1,Complete (after deadline),informada
+11,H2O,Logistic Brier,2,0.05177,submission_exp11_h2o_lb_top2_2026.csv,exp 11 - h20 - lb - top 2,Complete (after deadline),informada
+11,H2O,Logistic Brier,3,0.05346,submission_exp11_h2o_lb_top3_2026.csv,exp 11 - h20 - lb - top 3,Complete (after deadline),informada
+11,H2O,RMSE,1,0.04817,submission_exp11_h2o_rmse_top1_2026.csv,exp 11 - h20 - rmse - top 1,Complete (after deadline),informada
+11,H2O,RMSE,2,0.05556,submission_exp11_h2o_rmse_top2_2026.csv,exp 11 - h20 - rmse - top 2,Complete (after deadline),informada
+11,H2O,RMSE,3,0.05253,submission_exp11_h2o_rmse_top3_2026.csv,exp 11 - h20 - rmse - top 3,Complete (after deadline),informada
+11,TabPFN,Logistic Brier,1,0.04884,submission_exp11_tabpfn_lb_top1_2026.csv,exp 11 - tabfn - lb - top 1,Complete (after deadline),informada
+11,TabPFN,Logistic Brier,2,0.04892,submission_exp11_tabpfn_lb_top2_2026.csv,exp 11 - tabfn - lb - top 2,Complete (after deadline),informada
+11,TabPFN,Logistic Brier,3,0.04902,submission_exp11_tabpfn_lb_top3_2026.csv,exp 11 - tabfn - lb - top 3,Complete (after deadline),informada
+11,TabPFN,RMSE,1,0.04900,submission_exp11_tabpfn_rmse_top1_2026.csv,exp 11 - tabfn - rmse - top 1,Complete (after deadline),informada
+11,TabPFN,RMSE,2,0.04897,submission_exp11_tabpfn_rmse_top2_2026.csv,exp 11 - tabfn - rmse - top 2,Complete (after deadline),informada
+11,TabPFN,RMSE,3,0.04906,submission_exp11_tabpfn_rmse_top3_2026.csv,exp 11 - tabfn - rmse - top 3,Complete (after deadline),informada
+12,H2O,Logistic Brier,1,0.05217,submission_exp12_h2o_lb_top1_2026.csv,exp 12 - h20 lb,Complete (after deadline),informada
+12,H2O,RMSE,1,0.04848,submission_exp12_h2o_rmse_top1_2026.csv,exp 12 - h20 rmse,Complete (after deadline),informada
+12,TabPFN,Logistic Brier,1,0.04793,submission_exp12_tabpfn_lb_top1_2026.csv,exp 12 - tabpfn lb,Complete (after deadline),informada
+12,TabPFN,RMSE,1,0.04794,submission_exp12_tabpfn_rmse_top1_2026.csv,exp 12 - tabpfn rmse,Complete (after deadline),informada
+13,H2O,RMSE,1,0.04911,submission_exp13_h2o_rmse_top1_2026.csv,exp 13 - h2o top1,Complete (after deadline),informada
+13,H2O,RMSE,2,0.04863,submission_exp13_h2o_rmse_top2_2026.csv,exp 13 - h2o top2,Complete (after deadline),informada
+13,H2O,RMSE,3,0.04799,submission_exp13_h2o_rmse_top3_2026.csv,exp 13 - h2o top3,Complete (after deadline),informada
+13,TabPFN,RMSE,1,0.04774,submission_exp13_tabpfn_rmse_top1_2026.csv,exp 13 - tabpfn top1,Complete (after deadline),informada
+13,TabPFN,RMSE,2,0.04779,submission_exp13_tabpfn_rmse_top2_2026.csv,exp 13 - tabpfn top2,Complete (after deadline),informada
+13,TabPFN,RMSE,3,0.04753,submission_exp13_tabpfn_rmse_top3_2026.csv,exp 13 - tabpfn top3,Complete (after deadline),informada
+14,TabPFN,RMSE,1,0.04864,submission_exp14_tabpfn_rmse_top1_2026.csv,Exp 14 correto - Top 1,Complete (after deadline),corrigida
+14,TabPFN,RMSE,2,0.04812,submission_exp14_tabpfn_rmse_top2_2026.csv,Exp 14 correto - top 2,Complete (after deadline),corrigida
+14,TabPFN,RMSE,3,0.04786,submission_exp14_tabpfn_rmse_top3_2026.csv,Exp 14 correto - top 3,Complete (after deadline),corrigida
+14,TabPFN,RMSE,4,0.04793,submission_exp14_tabpfn_rmse_top4_2026.csv,Exp 14 correto - top 4,Complete (after deadline),corrigida
+14,TabPFN,RMSE,5,0.04849,submission_exp14_tabpfn_rmse_top5_2026.csv,Exp 14 correto - top 5,Complete (after deadline),corrigida
+15,TabPFN,RMSE,1,0.05265,submission_exp15_tabpfn_rmse_top1_2026.csv,exp 15 - top1,Complete (after deadline),informada
+15,TabPFN,RMSE,2,0.05056,submission_exp15_tabpfn_rmse_top2_2026.csv,exp 15 - top 2,Complete (after deadline),informada
+15,TabPFN,RMSE,3,0.04995,submission_exp15_tabpfn_rmse_top3_2026.csv,exp 15 - top 3,Complete (after deadline),informada
+15,TabPFN,RMSE,4,0.05179,submission_exp15_tabpfn_rmse_top4_2026.csv,exp 15 - top 4,Complete (after deadline),informada
+15,TabPFN,RMSE,5,0.05040,submission_exp15_tabpfn_rmse_top5_2026.csv,exp 15 - top 5,Complete (after deadline),informada
+16,H2O + TabPFN,Logistic Brier,1,0.04985,submission_exp16_ensemble_lb_top1_2026.csv,exp 16 - top 1,Complete (after deadline),informada
+16,H2O + TabPFN,Logistic Brier,2,0.04922,submission_exp16_ensemble_lb_top2_2026.csv,Exp 16 - Top 2,Complete (after deadline),informada
+16,H2O + TabPFN,Logistic Brier,3,0.05007,submission_exp16_ensemble_lb_top3_2026.csv,Exp 16 - Top 3,Complete (after deadline),informada
+16,H2O + TabPFN,Logistic Brier,4,0.04976,submission_exp16_ensemble_lb_top4_2026.csv,Exp 16 - Top 4,Complete (after deadline),informada
+16,H2O + TabPFN,Logistic Brier,5,0.04863,submission_exp16_ensemble_lb_top5_2026.csv,Exp 16 - Top 5,Complete (after deadline),informada

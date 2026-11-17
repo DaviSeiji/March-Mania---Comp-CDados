@@ -1,6 +1,20 @@
 # March-Mania---Comp-CDados
 Resolvendo: https://www.kaggle.com/competitions/march-machine-learning-mania-2026-logistic-brier
 
+## Resultados Kaggle
+
+[Resultados consolidados dos Experimentos 1–16](results/README.md), com ranking,
+melhor score por experimento e [tabela CSV](results/kaggle_results.csv).
+O Experimento 14 considera exclusivamente a execução corrigida.
+
+## Experimento 16 — Filtros e ensemble H2O + TabPFN
+
+[Notebook](notebooks/features_incrementais/exp16_filtros_ensemble.ipynb) e
+[documentação](docs/exp16.md). Recupera 29 features existentes, compara filtros
+F-test/MI e combina configurações H2O/TabPFN congeladas. Validação 2023–2025,
+234 cortes históricos planejados, checkpoints e Top 5 por Logistic Brier ponderada.
+Todas as etapas vêm habilitadas para execução manual do notebook.
+
 ## Experimento 8 — H2O AutoML
 
 Notebook: [exp8_h2o_automl.ipynb](notebooks/features_incrementais/exp8_h2o_automl.ipynb).

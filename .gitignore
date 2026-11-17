@@ -18,6 +18,7 @@ checkpoints/exp12/
 checkpoints/exp13/
 checkpoints/exp14/
 checkpoints/exp15/
+checkpoints/exp16/
 
 # Credencial local do TabPFN; nunca versionar.
 /.env.tabpfn
